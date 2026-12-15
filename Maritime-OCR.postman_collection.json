@@ -1,0 +1,155 @@
+{
+  "info": {
+    "name": "Maritime OCR",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Select PDFs in Upload PDFs > Body > files. Send Batch results repeatedly until COMPLETED or FINISHED_WITH_ERRORS."
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:8000"
+    },
+    {
+      "key": "batchId",
+      "value": ""
+    },
+    {
+      "key": "fileId",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/health"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP status\",()=>pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Upload PDFs",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/certificates/batches",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "files",
+              "type": "file",
+              "src": []
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP status\",()=>pm.response.to.have.status(202));",
+              "const b = pm.response.json();",
+              "pm.collectionVariables.set(\"batchId\", b.batchId);",
+              "pm.collectionVariables.set(\"fileId\", b.files[0].fileId);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Batch results",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/certificates/batches/{{batchId}}/results"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP status\",()=>pm.response.to.have.status(200));",
+              "pm.test(\"Progress\",()=>pm.expect(pm.response.json().summary.progress).to.be.within(0,100));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Batch status",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/certificates/batches/{{batchId}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP status\",()=>pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "First file result",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/certificates/results/{{fileId}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP status\",()=>pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Synchronous upload",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v1/certificates/process",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "files",
+              "type": "file",
+              "src": []
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP status\",()=>pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

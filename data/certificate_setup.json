@@ -1,37 +1,447 @@
-
 {
   "certificates": [
     {
-      "id": "all_in_one", "name": "All in One", "certificate_type": "Additional Certificate", "category": "CERTIFICATE",
-      "aliases": ["rating as able seafarer engine", "rating forming part of an engine-room watch", "certificate of proficiency for security training", "survival craft and rescue boats", "safety familiarization and basic training"],
-      "required_any": ["certificate of proficiency", "marine administration"], "expiration_policy": "from_document"
-    },
-    {
-      "id": "pssr", "name": "PSSR", "certificate_type": "Additional Certificate", "category": "CERTIFICATE",
-      "aliases": ["prevention of and response to violence and harassment", "including sexual harassment bullying and sexual assault", "personal safety and social responsibilities", "personal safety and social responsibility"],
+      "id": "all_in_one",
+      "name": "All in One",
+      "certificate_type": "Additional Certificate",
+      "category": "CERTIFICATE",
+      "aliases": [
+        "rating as able seafarer engine",
+        "rating forming part of an engine-room watch",
+        "rating forming part of an engine room watch",
+        "certificate of proficiency for security training",
+        "survival craft and rescue boats",
+        "proficiency in survival craft and rescue boats",
+        "safety familiarization and basic training",
+        "basic safety training",
+        "personal survival techniques",
+        "fire prevention and fire fighting"
+      ],
+      "required_any": [
+        "certificate of proficiency",
+        "marine administration"
+      ],
       "expiration_policy": "from_document"
     },
     {
-      "id": "covid_vaccine", "name": "COVID Vaccine", "certificate_type": "Personal Certificate", "category": "PERSONAL",
-      "aliases": ["covid-19 vaccination record card", "covid-19 vaccination certificate", "vaccination record card", "vaccine dose"],
+      "id": "pssr",
+      "name": "PSSR",
+      "certificate_type": "Additional Certificate",
+      "category": "CERTIFICATE",
+      "aliases": [
+        "prevention of and response to violence and harassment",
+        "including sexual harassment bullying and sexual assault",
+        "personal safety and social responsibilities",
+        "personal safety and social responsibility"
+      ],
       "expiration_policy": "from_document"
     },
     {
-      "id": "passport", "name": "여권/Passport", "certificate_type": "Personal Certificate", "category": "PERSONAL",
-      "aliases": ["republic of the union of myanmar", "passport", "passport no", "psmmr"],
+      "id": "covid_notary",
+      "name": "COVID Notary",
+      "certificate_type": "Personal Certificate",
+      "category": "PERSONAL",
+      "aliases": [
+        "covid-19 vaccination record card",
+        "covid-19 vaccination certificate",
+        "vaccination record card",
+        "vaccine dose"
+      ],
+      "expiration_policy": "from_document",
+      "require_engine": "paddleocr"
+    },
+    {
+      "id": "passport",
+      "name": "여권/Passport",
+      "certificate_type": "Personal Certificate",
+      "category": "PERSONAL",
+      "aliases": [
+        "republic of the union of myanmar",
+        "passport",
+        "passport no",
+        "psmmr"
+      ],
+      "expiration_policy": "from_document",
+      "license_pattern": "[A-Z]{1,3}\\d{6,9}"
+    },
+    {
+      "id": "sid",
+      "name": "선원등록증/SID",
+      "certificate_type": "Personal Certificate",
+      "category": "PERSONAL",
+      "aliases": [
+        "seafarers identity document",
+        "seafarer's identity document",
+        "seafarer identity document",
+        "seafarers identification document",
+        "seafarer identification document",
+        "seafarers identity card",
+        "seafarer identity card",
+        "seafarer id card",
+        "seafarer id",
+        "seafarers identification",
+        "seafarer identification",
+        "seafarer's identification",
+        "seafarers identity document sid",
+        "seafarer identity document sid",
+        "sid card",
+        "sid number",
+        "sid no",
+        "sid no.",
+        "ilo convention no 185",
+        "ilo convention c185",
+        "선원등록증"
+      ],
+      "required_any": [
+        "seafarers identity",
+        "seafarer identity",
+        "seafarers identification",
+        "seafarer identification",
+        "sid no",
+        "sid number",
+        "ilo convention no 185"
+      ],
+      "expiration_policy": "from_document",
+      "license_pattern": "[A-Z]{1,3}\\d{6,9}"
+    },
+    {
+      "id": "seaman_book",
+      "name": "선원수첩/Seaman Book (MM)",
+      "certificate_type": "Personal Certificate",
+      "category": "PERSONAL",
+      "aliases": [
+        "seaman book",
+        "seaman's book",
+        "seamans book",
+        "seamen book",
+        "seaman service book",
+        "seaman record book",
+        "seafarer book",
+        "seafarer's book",
+        "seafarers book",
+        "seafarer service book",
+        "seafarers service book",
+        "seafarer record book",
+        "seafarers record book",
+        "seafarers discharge book",
+        "seafarer's discharge book",
+        "seaman discharge book",
+        "continuous discharge certificate",
+        "continuous discharge book",
+        "continuous discharge certificate and seafarers identity document",
+        "seaman book myanmar",
+        "myanmar seaman book",
+        "myanmar seaman's book",
+        "myanmar seafarer book",
+        "seaman book mm",
+        "seafarer book mm",
+        "sirb",
+        "seafarers identification and record book",
+        "seafarer identification and record book",
+        "선원수첩"
+      ],
+      "required_any": [
+        "seaman book",
+        "seamans book",
+        "seaman's book",
+        "seafarer book",
+        "seafarers record book",
+        "seafarer record book",
+        "discharge book",
+        "continuous discharge",
+        "identification and record book"
+      ],
       "expiration_policy": "from_document"
     },
     {
-      "id": "sid", "name": "선원등록증/SID", "certificate_type": "Personal Certificate", "category": "PERSONAL",
-      "aliases": ["seafarers identity document", "seafarer's identity document", "seafarer identity document", "seafarers identification document", "seafarer identification document", "seafarers identity card", "seafarer identity card", "seafarer id card", "seafarer id", "seafarers identification", "seafarer identification", "seafarer's identification", "seafarers identity document sid", "seafarer identity document sid", "sid card", "sid number", "sid no", "sid no.", "ilo convention no 185", "ilo convention c185", "선원등록증"],
-      "required_any": ["seafarers identity", "seafarer identity", "seafarers identification", "seafarer identification", "sid no", "sid number", "ilo convention no 185"],
-      "expiration_policy": "from_document"
+      "id": "hr_certificate",
+      "name": "HR Certificate",
+      "certificate_type": "Additional Certificate",
+      "category": "CERTIFICATE",
+      "aliases": [
+        "certificate course completed seafarers book no",
+        "course completed seafarers book no course",
+        "completed seafarers book no course period",
+        "seafarers book no course period validity",
+        "seafarer labor human rights",
+        "until date of birth",
+        "this is to certify that the",
+        "is to certify that the above"
+      ],
+      "expiration_policy": "from_document",
+      "required_fields": [
+        "start_date",
+        "license_number",
+        "end_date"
+      ]
     },
     {
-      "id": "seaman_book", "name": "선원수첩/Seaman Book (MM)", "certificate_type": "Personal Certificate", "category": "PERSONAL",
-      "aliases": ["seaman book", "seaman's book", "seamans book", "seamen book", "seaman service book", "seaman record book", "seafarer book", "seafarer's book", "seafarers book", "seafarer service book", "seafarers service book", "seafarer record book", "seafarers record book", "seafarers discharge book", "seafarer's discharge book", "seaman discharge book", "continuous discharge certificate", "continuous discharge book", "continuous discharge certificate and seafarers identity document", "seaman book myanmar", "myanmar seaman book", "myanmar seaman's book", "myanmar seafarer book", "seaman book mm", "seafarer book mm", "sirb", "seafarers identification and record book", "seafarer identification and record book", "선원수첩"],
-      "required_any": ["seaman book", "seamans book", "seaman's book", "seafarer book", "seafarers record book", "seafarer record book", "discharge book", "continuous discharge", "identification and record book"],
-      "expiration_policy": "from_document"
+      "id": "medical_certificate",
+      "name": "Medical Certificate",
+      "certificate_type": "Additional Certificate",
+      "category": "PERSONAL",
+      "aliases": [
+        "seafarer issued under the provisions of",
+        "under the provisions of the stcw",
+        "as amended and the",
+        "standards as",
+        "no limitations or",
+        "the seafarer",
+        "of the union of myanmar ministry",
+        "communications department"
+      ],
+      "expiration_policy": "from_document",
+      "required_fields": [
+        "start_date",
+        "license_number",
+        "end_date"
+      ]
+    },
+    {
+      "id": "yellow_book",
+      "name": "Yellow Book",
+      "certificate_type": "Additional Certificate",
+      "category": "CERTIFICATE",
+      "aliases": [
+        "lnternationat certif icate of vaccination or",
+        "certif icate of vaccination or prophylaxis",
+        "icate of vaccination or prophylaxis lnternational",
+        "of vaccination or prophylaxis lnternational health",
+        "vaccination or prophylaxis lnternational health regulations",
+        "or prophylaxis lnternational health regulations 2005",
+        "prophylaxis lnternational health regulations 2005 certificat",
+        "lnternational health regulations 2005 certificat internationai"
+      ],
+      "expiration_policy": "from_document",
+      "required_fields": [
+        "start_date",
+        "license_number",
+        "end_date"
+      ]
+    },
+    {
+      "id": "medical_book",
+      "name": "Medical Book",
+      "certificate_type": "Additional Certificate",
+      "category": "CERTIFICATE",
+      "aliases": [
+        "communications department of marine administration arin",
+        "department of marine administration arin medical",
+        "of marine administration arin medical records",
+        "marine administration arin medical records for",
+        "administration arin medical records for myanmar",
+        "arin medical records for myanmar seafarers",
+        "medical records for myanmar seafarers issued",
+        "records for myanmar seafarers issued under"
+      ],
+      "expiration_policy": "from_document",
+      "required_fields": [
+        "start_date",
+        "license_number",
+        "end_date"
+      ]
+    },
+    {
+      "id": "medical_test",
+      "name": "Medical Test",
+      "certificate_type": "Additional Certificate",
+      "category": "CERTIFICATE",
+      "aliases": [
+        "without glasses",
+        "vision weight",
+        "with glasses",
+        "normal hearing blood pressure",
+        "mmhg left normal pulse rate",
+        "conditions of limbs normal",
+        "heart size sound normal",
+        "marital status married date of exam"
+      ],
+      "expiration_policy": "from_document",
+      "required_fields": [
+        "start_date",
+        "license_number",
+        "end_date"
+      ]
+    },
+    {
+      "id": "KM_certificate",
+      "name": "(KM) Certificate Of Endorsement",
+      "certificate_type": "Additional Certificate",
+      "category": "CERTIFICATE",
+      "aliases": [
+        "capacity chief mate",
+        "chief mate none",
+        "cargo handling and stowage",
+        "cargo handling and stowage management",
+        "navigation cargo handling and stowage",
+        "controlling the operation of the ship",
+        "controlling the operation of the ship and care",
+        "care for persons on board",
+        "navigation management",
+        "management none chief mate",
+        "function level limitations applying navigation",
+        "navigation cargo handling and stowage controlling",
+        "chief mate limitations applying"
+      ],
+      "expiration_policy": "from_document",
+      "required_fields": [
+        "start_date",
+        "license_number",
+        "end_date"
+      ],
+      "required_any": [
+        "chief mate",
+        "cargo handling and stowage",
+        "controlling the operation of the ship"
+      ]
+    },
+    {
+      "id": "KM_COE_GMDSS",
+      "name": "(KM) Certificate Of Endorsement (GMDSS)",
+      "certificate_type": "Additional Certificate",
+      "category": "CERTIFICATE",
+      "aliases": [
+        "gmdss radio operator",
+        "capacity gmdss radio operator",
+        "gmdss radio operator none",
+        "radiocommunications operational",
+        "radiocommunications operational none",
+        "function level limitations applying radiocommunications",
+        "operational none gmdss radio operator",
+        "endorsement gmdss radio operator",
+        "radio operator operational",
+        "gmdss radio operator limitations applying"
+      ],
+      "expiration_policy": "from_document",
+      "required_fields": [
+        "start_date",
+        "license_number",
+        "end_date"
+      ],
+      "required_any": [
+        "gmdss radio operator"
+      ]
+    },
+    {
+      "id": "GM_certificate",
+      "name": "(GM) Certificate Of Endorsement",
+      "certificate_type": "Additional Certificate",
+      "category": "CERTIFICATE",
+      "aliases": [
+        "gambia international ship registry",
+        "applicable safe manning requirements of the gambia",
+        "safe manning requirements of the gambia international ship registry",
+        "navigation management",
+        "cargo handling and stowage management",
+        "controlling the operation of the ship",
+        "ship and care for persons on board",
+        "navigation cargo handling and stowage",
+        "capacity chief mate",
+        "chief mate none",
+        "management chief mate",
+        "navigation management none",
+        "cargo handling and stowage management none",
+        "the lawful holder of this endorsement may serve"
+      ],
+      "required_any": [
+        "chief mate",
+        "cargo handling and stowage",
+        "controlling the operation of the ship"
+      ],
+      "expiration_policy": "from_document",
+      "required_fields": [
+        "start_date",
+        "license_number",
+        "end_date"
+      ]
+    },
+    {
+      "id": "GM_COE_GMDSS",
+      "name": "(GM) Certificate Of Endorsement (GMDSS)",
+      "certificate_type": "Additional Certificate",
+      "category": "CERTIFICATE",
+      "aliases": [
+        "gambia international ship registry",
+        "applicable safe manning requirements of the gambia",
+        "safe manning requirements of the gambia international ship registry",
+        "radiocommunications operational",
+        "radiocommunications operational none",
+        "gmdss radio operator",
+        "capacity gmdss radio operator",
+        "gmdss radio operator none",
+        "operational gmdss radio operator",
+        "function level limitations applying radiocommunications",
+        "the lawful holder of this endorsement may serve",
+        "gambia international ship registry gmdss",
+        "radiocommunications operational limitations applying"
+      ],
+      "required_any": [
+        "gmdss radio operator"
+      ],
+      "expiration_policy": "from_document",
+      "required_fields": [
+        "start_date",
+        "license_number",
+        "end_date"
+      ]
+    },
+    {
+      "id": "MH_certificate",
+      "name": "(MH) Certificate Of Endorsement",
+      "certificate_type": "Additional Certificate",
+      "category": "CERTIFICATE",
+      "aliases": [
+        "republic of the marshall islands",
+        "marshall islands maritime administrator",
+        "marshall islands maritime administration",
+        "the lawful holder of this certificate may serve",
+        "chief mate",
+        "capacity chief mate",
+        "navigation management",
+        "cargo handling and stowage",
+        "controlling the operation of the ship and care for persons on board",
+        "safe manning requirements of the administration"
+      ],
+      "required_any": [
+        "chief mate",
+        "cargo handling and stowage",
+        "controlling the operation of the ship"
+      ],
+      "expiration_policy": "from_document",
+      "required_fields": [
+        "start_date",
+        "license_number",
+        "end_date"
+      ]
+    },
+    {
+      "id": "MH_COE_GMDSS",
+      "name": "(MH) Certificate Of Endorsement (GMDSS)",
+      "certificate_type": "Additional Certificate",
+      "category": "CERTIFICATE",
+      "aliases": [
+        "republic of the marshall islands",
+        "marshall islands maritime administrator",
+        "marshall islands maritime administration",
+        "general operator gmdss",
+        "general operator - gmdss",
+        "capacity general operator gmdss",
+        "radiocommunications operational",
+        "the lawful holder of this certificate may serve",
+        "gmdss radio operator",
+        "global maritime distress and safety system"
+      ],
+      "required_any": [
+        "general operator gmdss",
+        "general operator - gmdss",
+        "gmdss radio operator"
+      ],
+      "expiration_policy": "from_document",
+      "required_fields": [
+        "start_date",
+        "license_number",
+        "end_date"
+      ]
     }
   ]
 }

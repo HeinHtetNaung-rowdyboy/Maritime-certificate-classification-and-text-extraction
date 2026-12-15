@@ -1,5 +1,11 @@
-.env
+﻿.env
 venv/
 __pycache__/
 .pytest_cache/
 *.pyc
+/data/samples/
+/data/labels/
+/data/certificate_jobs/
+/benchmark_results.*
+/*_ocr.txt
+

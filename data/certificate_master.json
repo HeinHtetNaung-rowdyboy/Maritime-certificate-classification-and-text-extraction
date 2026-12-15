@@ -1,0 +1,4431 @@
+{
+  "status": true,
+  "code": 200,
+  "message": "",
+  "data": [
+    {
+      "id": 9,
+      "code": "(MH) SB",
+      "name": " (MH) Seaman Book",
+      "nameKorea": "선원수첩",
+      "category": "PERSONAL",
+      "expiration": "DateLimit",
+      "typeId": 1,
+      "typeName": "Personal Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "SEAMAN BOOK (MH)",
+        "MARSHALL ISLANDS SEAMAN BOOK",
+        "REPUBLIC OF THE MARSHALL ISLANDS SEAFARER'S IDENTIFICATION AND RECORD BOOK",
+        "DEPARTMENT OF MARINE ADMINISTRATION",
+        "Seafarer's Identification and Record Book"
+      ]
+    },
+    {
+      "id": 76,
+      "code": "BZ_COE",
+      "name": "(BZ) Certificate Of Endorsement",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 12,
+      "typeName": "Belize Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Endorsement Attesting the Recognition"
+      ]
+    },
+    {
+      "id": 77,
+      "code": "BZ_COE_GMDSS",
+      "name": "(BZ) Certificate Of Endorsement (GMDSS)",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 12,
+      "typeName": "Belize Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "GMDSS Radio Operator",
+        "Radio Operator",
+        "Regulation IV/2"
+      ]
+    },
+    {
+      "id": 117,
+      "code": "CN_COC",
+      "name": "(CN) Certificate of Competency",
+      "nameKorea": "",
+      "category": "CERTIFICATE",
+      "expiration": "None",
+      "typeId": 18,
+      "typeName": "Training, Cert for Chinese",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 118,
+      "code": "CN_ID_CARD",
+      "name": "(CN) ID CARD",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "None",
+      "typeId": 18,
+      "typeName": "Training, Cert for Chinese",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        }
+      ],
+      "keyword": [
+        "Seaman's Identity Card",
+        "Identity Card"
+      ]
+    },
+    {
+      "id": 119,
+      "code": "CN_MEDICAL",
+      "name": "(CN) Medical",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 18,
+      "typeName": "Training, Cert for Chinese",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Medical Certificate",
+        "Medical Examination",
+        "Medical Fitness"
+      ]
+    },
+    {
+      "id": 120,
+      "code": "CN_PASSENGER",
+      "name": "(CN) Special training for seafarers on passenger ship",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 18,
+      "typeName": "Training, Cert for Chinese",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Special Training for Seafarers on Passenger Ship"
+      ]
+    },
+    {
+      "id": 68,
+      "code": "GM_COE",
+      "name": "(GM) Certificate Of Endorsement",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 9,
+      "typeName": "Gambia Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Endorsement Attesting the Recognition"
+      ]
+    },
+    {
+      "id": 69,
+      "code": "GM_COE_GMDSS",
+      "name": "(GM) Certificate Of Endorsement (GMDSS)",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 9,
+      "typeName": "Gambia Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "GMDSS Radio Operator",
+        "Radio Operator",
+        "Regulation IV/2"
+      ]
+    },
+    {
+      "id": 70,
+      "code": "GM_SSO",
+      "name": "(GM) Certificate Of Endorsement (SSO)",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 9,
+      "typeName": "Gambia Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Ship Security Officer"
+      ]
+    },
+    {
+      "id": 89,
+      "code": "ID_COC",
+      "name": "(ID) Certificate of Competency",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 14,
+      "typeName": "Training, Cert for Indonesian",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 90,
+      "code": "ID_COCE",
+      "name": "(ID) Certificate Of Endorsement",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 14,
+      "typeName": "Training, Cert for Indonesian",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 92,
+      "code": "ID_IMDG",
+      "name": "(ID) Dangerous Hazardous Harmful Cargoes(IMDG Code) Training Programme",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 14,
+      "typeName": "Training, Cert for Indonesian",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "IMDG Code",
+        "Dangerous, Hazardous and Harmful Cargoes"
+      ]
+    },
+    {
+      "id": 94,
+      "code": "ID_FH",
+      "name": "(ID) Food Handling",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 14,
+      "typeName": "Training, Cert for Indonesian",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Food Handling"
+      ]
+    },
+    {
+      "id": 95,
+      "code": "ID_FS",
+      "name": "(ID) Food Safety",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 14,
+      "typeName": "Training, Cert for Indonesian",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Food Safety"
+      ]
+    },
+    {
+      "id": 91,
+      "code": "ID_GMDSS",
+      "name": "(ID) GMDSS Radio Operator",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 14,
+      "typeName": "Training, Cert for Indonesian",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 93,
+      "code": "ID_ISM",
+      "name": "(ID) International Safety Management Code",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 14,
+      "typeName": "Training, Cert for Indonesian",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "International Safety Management"
+      ]
+    },
+    {
+      "id": 73,
+      "code": "KM_COE",
+      "name": "(KM) Certificate Of Endorsement",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 11,
+      "typeName": "Comoros Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Endorsement Attesting the Recognition"
+      ]
+    },
+    {
+      "id": 74,
+      "code": "KM_COE_GMDSS",
+      "name": "(KM) Certificate Of Endorsement (GMDSS)",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 11,
+      "typeName": "Comoros Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "GMDSS Radio Operator",
+        "Radio Operator",
+        "Regulation IV/2"
+      ]
+    },
+    {
+      "id": 75,
+      "code": "KM_SSO",
+      "name": "(KM) Certificate Of Endorsement (SSO)",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 11,
+      "typeName": "Comoros Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Ship Security Officer"
+      ]
+    },
+    {
+      "id": 45,
+      "code": "KR_COQ",
+      "name": "(KR) / 당직부원/Certificate of Qualification Watchkeeping",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 6,
+      "typeName": "Korea Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Certificate of Qualification"
+      ]
+    },
+    {
+      "id": 44,
+      "code": "KR_C_PSCRB",
+      "name": "(KR) / 자격증 - 구명정수/Certificate - Survival Craft and Rescue boat",
+      "nameKorea": "",
+      "category": "CERTIFICATE",
+      "expiration": "None",
+      "typeId": 6,
+      "typeName": "Korea Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Survival Craft and Rescue Boat"
+      ]
+    },
+    {
+      "id": 81,
+      "code": "KR_C_MCT",
+      "name": "(KR) / 자격증 - 의료관리자/Certificate - Medical Care",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 13,
+      "typeName": "Training, Cert for Korean",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Medical Care"
+      ]
+    },
+    {
+      "id": 85,
+      "code": "KR_C_SCK",
+      "name": "(KR) /자격증 - 선박조리사/Certificate - Ship's Cook",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 13,
+      "typeName": "Training, Cert for Korean",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Ships Cook"
+      ]
+    },
+    {
+      "id": 84,
+      "code": "KR_Safety_Officer",
+      "name": "(KR)/ 선박안전관리자/Shipboard Safety Officer",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 13,
+      "typeName": "Training, Cert for Korean",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 43,
+      "code": "KR_COE",
+      "name": "(KR)/ 승무자격증(한국면허)/COE for COC",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 6,
+      "typeName": "Korea Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Certificate of Endorsement",
+        "Endorsement Attesting the Recognition"
+      ]
+    },
+    {
+      "id": 82,
+      "code": "KR_MPP",
+      "name": "(KR)/ 오염방지관리인/Marine pollution prevention course",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 13,
+      "typeName": "Training, Cert for Korean",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Marine Pollution Prevention"
+      ]
+    },
+    {
+      "id": 78,
+      "code": "KR_CTMC",
+      "name": "(KR)/ 원양선직무교육 (항해/기관)/Competence Training for Master and chief mates",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 13,
+      "typeName": "Training, Cert for Korean",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Competence Training"
+      ]
+    },
+    {
+      "id": 46,
+      "code": "KR_ABLE",
+      "name": "(KR)/ 유능부원/Able Ratings (II/5, III/5)",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 6,
+      "typeName": "Korea Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Able Ratings",
+        "Able Seafarer"
+      ]
+    },
+    {
+      "id": 83,
+      "code": "KR_MPPC",
+      "name": "(KR)/ 유해액체관리인/Marine pollution prevention course (Chemical)",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 13,
+      "typeName": "Training, Cert for Korean",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Noxious Liquid Substances"
+      ]
+    },
+    {
+      "id": 47,
+      "code": "KR_C_BOCT",
+      "name": "(KR)/ 자격증 - 기초탱커 승무자격증/Certificate - Basic Oil/Chemical Tanker",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 6,
+      "typeName": "Korea Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Basic Training for Oil and Chemical Tanker"
+      ]
+    },
+    {
+      "id": 48,
+      "code": "KR_C_AOT",
+      "name": "(KR)/ 자격증 - 상급 유조선/Certificate - Advanced Oil Tanker",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 6,
+      "typeName": "Korea Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Advanced Training for Oil Tanker"
+      ]
+    },
+    {
+      "id": 49,
+      "code": "KR_C_ACT",
+      "name": "(KR)/ 자격증 - 상급 케미칼 탱커/Certificate - Advanced Chemical Tanker",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 6,
+      "typeName": "Korea Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Advanced Training for Chemical Tanker"
+      ]
+    },
+    {
+      "id": 50,
+      "code": "KR_KML",
+      "name": "(KR)/ 해사법규/Korea Maritime Law",
+      "nameKorea": "",
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 6,
+      "typeName": "Korea Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "KOREAN MARITIME LAW CERTIFICATE",
+        "MARITIME LAW OF REPUBLIC OF KOREA",
+        "KOREAN MARITIME LEGISLATION",
+        "Korea Maritime Law",
+        "Maritime Law"
+      ]
+    },
+    {
+      "id": 136,
+      "code": "MH_AOA",
+      "name": "(MH) AOA",
+      "nameKorea": null,
+      "category": "ETC",
+      "expiration": null,
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 71,
+      "code": "MH_COE",
+      "name": "(MH) Certificate Of Endorsement",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 10,
+      "typeName": "Marshall Islands Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Endorsement Attesting the Recognition"
+      ]
+    },
+    {
+      "id": 72,
+      "code": "MH_COE_GMDSS",
+      "name": "(MH) Certificate Of Endorsement (GMDSS)",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 10,
+      "typeName": "Marshall Islands Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "GMDSS Radio Operator",
+        "Radio Operator",
+        "Regulation IV/2"
+      ]
+    },
+    {
+      "id": 135,
+      "code": "MH_MEDICAL",
+      "name": "(MH)MEDICAL",
+      "nameKorea": null,
+      "category": "ETC",
+      "expiration": null,
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 96,
+      "code": "MM_COC",
+      "name": "(MM) Certificate Of Competency",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 15,
+      "typeName": "Training, Cert for Myanmar",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 99,
+      "code": "MM_EDH",
+      "name": "(MM) Efficient Deck Hand",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 15,
+      "typeName": "Training, Cert for Myanmar",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 100,
+      "code": "MM_ETR",
+      "name": "(MM) Electro Technical Rating",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 15,
+      "typeName": "Training, Cert for Myanmar",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Electro Technical Rating",
+        "Electro-Technical Rating"
+      ]
+    },
+    {
+      "id": 97,
+      "code": "MM_HVM",
+      "name": "(MM) High Voltage Management",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 15,
+      "typeName": "Training, Cert for Myanmar",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "High Voltage Management",
+        "High Voltage Installation"
+      ]
+    },
+    {
+      "id": 98,
+      "code": "MM_HVO",
+      "name": "(MM) High Voltage Training",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 15,
+      "typeName": "Training, Cert for Myanmar",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "High Voltage Operation",
+        "High Voltage Training"
+      ]
+    },
+    {
+      "id": 107,
+      "code": "PH_AIS",
+      "name": "(PH) Automatic Identification System",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 16,
+      "typeName": "Training, Cert for Philippine",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 108,
+      "code": "PH_CHCC",
+      "name": "(PH) Cargo Handling and Care of Cargo",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 16,
+      "typeName": "Training, Cert for Philippine",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 106,
+      "code": "PH_COC",
+      "name": "(PH) Certificate Of Competency",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 16,
+      "typeName": "Training, Cert for Philippine",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 101,
+      "code": "PH_CMC",
+      "name": "(PH) Consolidated MARPOL 73/78 Course",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 16,
+      "typeName": "Training, Cert for Philippine",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Consolidated MARPOL",
+        "MARPOL 73/78"
+      ]
+    },
+    {
+      "id": 109,
+      "code": "PH_DHHC",
+      "name": "(PH) Dangerous Hazardous Harmful Cargoes",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 16,
+      "typeName": "Training, Cert for Philippine",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Dangerous, Hazardous and Harmful Cargoes"
+      ]
+    },
+    {
+      "id": 105,
+      "code": "PH_MEDICAL",
+      "name": "(PH) Medical",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 16,
+      "typeName": "Training, Cert for Philippine",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Medical Certificate",
+        "Medical Examination",
+        "Medical Fitness"
+      ]
+    },
+    {
+      "id": 104,
+      "code": "PH_PSCRB",
+      "name": "(PH) Proficiency in Survival Craft & Rescue Boat",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 16,
+      "typeName": "Training, Cert for Philippine",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Proficiency in Survival Craft",
+        "Survival Craft and Rescue Boat"
+      ]
+    },
+    {
+      "id": 103,
+      "code": "PH_SCOC",
+      "name": "(PH) Ship Crane Operators Course",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 16,
+      "typeName": "Training, Cert for Philippine",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Ship Crane Operator"
+      ]
+    },
+    {
+      "id": 102,
+      "code": "PH_DSD",
+      "name": "(PH) Ship Security Awareness Training and Seafarers With Designated Security Duties",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 16,
+      "typeName": "Training, Cert for Philippine",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Designated Security Duties",
+        "Security Awareness Training"
+      ]
+    },
+    {
+      "id": 60,
+      "code": "PN_SSO",
+      "name": "(PN) / 선박보안교육(상급)/Ship security Officer Training",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 7,
+      "typeName": "Panama Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Ship Security Officer"
+      ]
+    },
+    {
+      "id": 62,
+      "code": "PN_DSD",
+      "name": "(PN) / 선박보안교육(중급)/Designated Security Duty",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 7,
+      "typeName": "Panama Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Designated Security Duties"
+      ]
+    },
+    {
+      "id": 61,
+      "code": "PN_SA",
+      "name": "(PN) / 선박보안교육(초급)/Ship Security Awareness",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 7,
+      "typeName": "Panama Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Security Awareness"
+      ]
+    },
+    {
+      "id": 64,
+      "code": "PN_SCKE",
+      "name": "(PN) / 선박조리사 인증/Ship's Cook Endorsement",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 7,
+      "typeName": "Panama Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Ship Cook Endorsement",
+        "Cook Endorsement"
+      ]
+    },
+    {
+      "id": 52,
+      "code": "PN_SB_GOC",
+      "name": "(PN) /GOC-선원수첩/SEAMAN BOOK",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 7,
+      "typeName": "Panama Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 63,
+      "code": "PN_MEDICAL",
+      "name": "(PN) /Medical/Medical",
+      "nameKorea": "",
+      "category": "CERTIFICATE",
+      "expiration": "None",
+      "typeId": 7,
+      "typeName": "Panama Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Medical Certificate",
+        "Medical Examination",
+        "Medical Fitness"
+      ]
+    },
+    {
+      "id": 55,
+      "code": "PN_COQ",
+      "name": "(PN) /당직부원/Certificate of Qualification Watchkeeping",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 7,
+      "typeName": "Panama Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Certificate of Qualification"
+      ]
+    },
+    {
+      "id": 56,
+      "code": "PN_SCK",
+      "name": "(PN) /선박조리사/Ships Cook Course",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 7,
+      "typeName": "Panama Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Ships Cook"
+      ]
+    },
+    {
+      "id": 57,
+      "code": "PN_BOCT",
+      "name": "(PN) /탱커기초교육/Basic Training for Oil and Chemical",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 7,
+      "typeName": "Panama Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Basic Training for Oil and Chemical Tanker"
+      ]
+    },
+    {
+      "id": 58,
+      "code": "PN_AOT",
+      "name": "(PN) /탱커직무교육 (오일)/Advanced Training for Oil Tanker",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 7,
+      "typeName": "Panama Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Advanced Training for Oil Tanker"
+      ]
+    },
+    {
+      "id": 59,
+      "code": "PN_ACT",
+      "name": "(PN) /탱커직무교육 (케미컬)/Advanced Training for Chemical Tanker",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 7,
+      "typeName": "Panama Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Advanced Training for Chemical Tanker"
+      ]
+    },
+    {
+      "id": 54,
+      "code": "PN_GOC",
+      "name": "(PN) /통신면허/Certificate of Competency (Radio)",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 7,
+      "typeName": "Panama Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Radio Operator",
+        "GMDSS General Operator"
+      ]
+    },
+    {
+      "id": 53,
+      "code": "PN_COE",
+      "name": "(PN) /파나마 해기면허/Certificate of Endorsement of Panama",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 7,
+      "typeName": "Panama Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Certificate of Endorsement",
+        "Panama Maritime Authority",
+        "Endorsement Attesting the Recognition"
+      ]
+    },
+    {
+      "id": 156,
+      "code": "PN_PDE",
+      "name": "(PN)PDE",
+      "nameKorea": null,
+      "category": "ETC",
+      "expiration": null,
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 115,
+      "code": "RU_ECDIS",
+      "name": "(RU) ECDIS",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 17,
+      "typeName": "Training, Cert for Russian",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Electronic Chart Display and Information System"
+      ]
+    },
+    {
+      "id": 111,
+      "code": "RU_COC",
+      "name": "(RU)Certificate Of Competency",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 17,
+      "typeName": "Training, Cert for Russian",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 112,
+      "code": "RU_GOC",
+      "name": "(RU)Certificate Of Competency(Radio)",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 17,
+      "typeName": "Training, Cert for Russian",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Radio Operator",
+        "GMDSS General Operator"
+      ]
+    },
+    {
+      "id": 65,
+      "code": "STP_COE",
+      "name": "(STP) Certificate Of Endorsement",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 8,
+      "typeName": "Sao Tome Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Endorsement Attesting the Recognition"
+      ]
+    },
+    {
+      "id": 66,
+      "code": "STP_COE_GMDSS",
+      "name": "(STP) Certificate Of Endorsement (GMDSS)",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 8,
+      "typeName": "Sao Tome Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "GMDSS Radio Operator",
+        "Radio Operator",
+        "Regulation IV/2"
+      ]
+    },
+    {
+      "id": 67,
+      "code": "STP_SSO",
+      "name": "(STP) Certificate Of Endorsement (SSO)",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 8,
+      "typeName": "Sao Tome Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Ship Security Officer"
+      ]
+    },
+    {
+      "id": 157,
+      "code": "AGGREMENT_LETTER",
+      "name": "AGGREMENT LETTER",
+      "nameKorea": null,
+      "category": "ETC",
+      "expiration": "None",
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        }
+      ],
+      "keyword": [
+        "Agreement Letter",
+        "Letter of Agreement"
+      ]
+    },
+    {
+      "id": 132,
+      "code": "ALL_IN_ONE",
+      "name": "All In One",
+      "nameKorea": null,
+      "category": "ETC",
+      "expiration": null,
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 158,
+      "code": "APPRAISAL_REPORT",
+      "name": "Appraisal Report",
+      "nameKorea": null,
+      "category": "ETC",
+      "expiration": null,
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 110,
+      "code": "BRMT",
+      "name": "Bridge Resource Management Training",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 16,
+      "typeName": "Training, Cert for Philippine",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 128,
+      "code": "COVID_NOTARY",
+      "name": "Covid Notary",
+      "nameKorea": "",
+      "category": "PERSONAL",
+      "expiration": "None",
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Notary Public",
+        "Notarial Translation"
+      ]
+    },
+    {
+      "id": 127,
+      "code": "COVID_VACCINE",
+      "name": "Covid Vaccine",
+      "nameKorea": "",
+      "category": "PERSONAL",
+      "expiration": "None",
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 133,
+      "code": "ECIDS_CERT",
+      "name": "ECIDS",
+      "nameKorea": null,
+      "category": "ETC",
+      "expiration": null,
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 180,
+      "code": "ENC",
+      "name": "EVALUATION OF NEW CREW",
+      "nameKorea": "",
+      "category": "CERTIFICATE",
+      "expiration": "None",
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [],
+      "keyword": []
+    },
+    {
+      "id": 131,
+      "code": "EXT_SEA_CONTRACT",
+      "name": "Extension Contract of Employment for Seafarer",
+      "nameKorea": "",
+      "category": "ETC",
+      "expiration": "DateLimit",
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Extension of Contract",
+        "Contract Extension"
+      ]
+    },
+    {
+      "id": 122,
+      "code": "HR_CERT",
+      "name": "HR Certificate",
+      "nameKorea": "",
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "Testing Number",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Labor Rights and Human Rights",
+        "Protection of Seafarers",
+        "Human Rights"
+      ]
+    },
+    {
+      "id": 129,
+      "code": "KML_CERT",
+      "name": "KML Certificate",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Korea Maritime Law"
+      ]
+    },
+    {
+      "id": 179,
+      "code": "MH(ENDORSEMENT)",
+      "name": "MARSHALL ENDORSEMENT",
+      "nameKorea": "",
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 10,
+      "typeName": "Marshall Islands Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "START"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 173,
+      "code": "MI271",
+      "name": "MARSHALL ISLANDS APPLICATION",
+      "nameKorea": "",
+      "category": "CERTIFICATE",
+      "expiration": "None",
+      "typeId": 10,
+      "typeName": "Marshall Islands Flag",
+      "certificateAttachField": [],
+      "keyword": []
+    },
+    {
+      "id": 175,
+      "code": "MI 274",
+      "name": "MARSHALL ISLANDS APPLICATION",
+      "nameKorea": "",
+      "category": "CERTIFICATE",
+      "expiration": "None",
+      "typeId": 10,
+      "typeName": "Marshall Islands Flag",
+      "certificateAttachField": [],
+      "keyword": []
+    },
+    {
+      "id": 174,
+      "code": "MI273C",
+      "name": "MARSHALL ISLANDS APPLICATION",
+      "nameKorea": "",
+      "category": "CERTIFICATE",
+      "expiration": "None",
+      "typeId": 10,
+      "typeName": "Marshall Islands Flag",
+      "certificateAttachField": [],
+      "keyword": []
+    },
+    {
+      "id": 176,
+      "code": "MI-NV",
+      "name": "MARSHALL ISLANDS NAVIGATION",
+      "nameKorea": "",
+      "category": "CERTIFICATE",
+      "expiration": "None",
+      "typeId": 10,
+      "typeName": "Marshall Islands Flag",
+      "certificateAttachField": [],
+      "keyword": []
+    },
+    {
+      "id": 177,
+      "code": "MI-RC",
+      "name": "MARSHALL ISLANDS RADIOCOMMUNICATIONS",
+      "nameKorea": "",
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 10,
+      "typeName": "Marshall Islands Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "START"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 134,
+      "code": "MH_2ND_MATE",
+      "name": "Marshall Islands(2nd mate)",
+      "nameKorea": null,
+      "category": "ETC",
+      "expiration": null,
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 123,
+      "code": "MEDICAL_BOOK",
+      "name": "Medical Book",
+      "nameKorea": null,
+      "category": "PERSONAL",
+      "expiration": "None",
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        }
+      ],
+      "keyword": [
+        "Medical Record Book"
+      ]
+    },
+    {
+      "id": 124,
+      "code": "MEDICAL_CERT",
+      "name": "Medical Certificate",
+      "nameKorea": null,
+      "category": "PERSONAL",
+      "expiration": null,
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 125,
+      "code": "MEDICAL_TEST",
+      "name": "Medical Test",
+      "nameKorea": null,
+      "category": "PERSONAL",
+      "expiration": "DateLimit",
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 172,
+      "code": "P-10001",
+      "name": "Passport",
+      "nameKorea": "",
+      "category": "PERSONAL",
+      "expiration": "DateLimit",
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        },
+        {
+          "id": null,
+          "fieldName": "Passport",
+          "field": "NUMBER"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 121,
+      "code": "PSSR",
+      "name": "PSSR",
+      "nameKorea": "",
+      "category": "CERTIFICATE",
+      "expiration": "None",
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Personal Safety and Social Responsibilities",
+        "Personal Safety and Social Responsibility"
+      ]
+    },
+    {
+      "id": 168,
+      "code": "SBKR",
+      "name": "Seaman Book (KR)",
+      "nameKorea": "선원수첩",
+      "category": "PERSONAL",
+      "expiration": "DateLimit",
+      "typeId": 1,
+      "typeName": "Personal Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "LicenseNumber",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Tester"
+      ]
+    },
+    {
+      "id": 29,
+      "code": "SSA",
+      "name": "Ship Security Awareness",
+      "nameKorea": "선박보안교육(초급)",
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 4,
+      "typeName": "Security Education",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Security Awareness",
+        "Security Related Familiarization"
+      ]
+    },
+    {
+      "id": 160,
+      "code": "FV",
+      "name": "Standards of Training, Certification and Watchkeeping",
+      "nameKorea": "Korean",
+      "category": "ETC",
+      "expiration": "DateLimit",
+      "typeId": 23,
+      "typeName": "azm personal",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        }
+      ],
+      "keyword": [
+        "JJ"
+      ]
+    },
+    {
+      "id": 169,
+      "code": "T001",
+      "name": "Testing",
+      "nameKorea": "선원수첩",
+      "category": "CERTIFICATE",
+      "expiration": "None",
+      "typeId": 23,
+      "typeName": "azm personal",
+      "certificateAttachField": [],
+      "keyword": [
+        "TT"
+      ]
+    },
+    {
+      "id": 171,
+      "code": "CP-10001",
+      "name": "Testing PO",
+      "nameKorea": "선원수첩",
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        }
+      ],
+      "keyword": [
+        "PO"
+      ]
+    },
+    {
+      "id": 178,
+      "code": "TDR",
+      "name": "TRAINING & DRILL REPORT",
+      "nameKorea": "교육훈련 보고서",
+      "category": "CERTIFICATE",
+      "expiration": "None",
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [],
+      "keyword": []
+    },
+    {
+      "id": 130,
+      "code": "WELDING_CERT",
+      "name": "Welding Certificate",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 126,
+      "code": "YELLOW_BOOK",
+      "name": "Yellow Book",
+      "nameKorea": "",
+      "category": "PERSONAL",
+      "expiration": "None",
+      "typeId": 19,
+      "typeName": "Additional Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        }
+      ],
+      "keyword": [
+        "Yellow Card"
+      ]
+    },
+    {
+      "id": 11,
+      "code": "SEA",
+      "name": "근로계약서/Contract of Employment for Seafarer",
+      "nameKorea": "",
+      "category": "PERSONAL",
+      "expiration": "DateLimit",
+      "typeId": 1,
+      "typeName": "Personal Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "SEAFARER EMPLOYMENT AGREEMENT",
+        "SEAFARER CONTRACT",
+        "CREW AGREEMENT",
+        "Seafarer's Employment Agreement",
+        "Contract of Employment",
+        "Employment Agreement"
+      ]
+    },
+    {
+      "id": 24,
+      "code": "BST",
+      "name": "기초안전/Basic Safety Training",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 3,
+      "typeName": "Safety Education",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Basic Safety Training",
+        "Basic Training",
+        "STCW A-VI/1"
+      ]
+    },
+    {
+      "id": 116,
+      "code": "RU_Watch_Keeping",
+      "name": "당직부원/Watch Keeping",
+      "nameKorea": "",
+      "category": "CERTIFICATE",
+      "expiration": "None",
+      "typeId": 17,
+      "typeName": "Training, Cert for Russian",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        }
+      ],
+      "keyword": [
+        "Watchkeeping",
+        "Rating Forming Part of a Navigational Watch"
+      ]
+    },
+    {
+      "id": 20,
+      "code": "COQ_II_4",
+      "name": "당직부원/Watch Keeping (COQ II/4, III/4)",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 2,
+      "typeName": "COC of seafarer's country",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Certificate of Qualification",
+        "Rating Forming Part of a Navigational Watch",
+        "Rating Forming Part of an Engineering Watch"
+      ]
+    },
+    {
+      "id": 34,
+      "code": "RADAR",
+      "name": "레이더(시뮬레이션)/Radar Simulation",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 5,
+      "typeName": "Job skill education",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Radar Navigation",
+        "Radar Simulator",
+        "Radar Observation and Plotting"
+      ]
+    },
+    {
+      "id": 113,
+      "code": "RU_ROSC",
+      "name": "레이더(시뮬레이션)/Radar Simulation",
+      "nameKorea": "",
+      "category": "CERTIFICATE",
+      "expiration": "None",
+      "typeId": 17,
+      "typeName": "Training, Cert for Russian",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        }
+      ],
+      "keyword": [
+        "Radar Simulator",
+        "Radar Observation and Plotting"
+      ]
+    },
+    {
+      "id": 35,
+      "code": "ARPA",
+      "name": "레이더(알파)/Radar Arpa",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 5,
+      "typeName": "Job skill education",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Automatic Radar Plotting Aid",
+        "Radar ARPA"
+      ]
+    },
+    {
+      "id": 114,
+      "code": "RU_ARPA",
+      "name": "레이더(알파)/Radar Simulation",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 17,
+      "typeName": "Training, Cert for Russian",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Automatic Radar Plotting Aid",
+        "Radar ARPA"
+      ]
+    },
+    {
+      "id": 42,
+      "code": "RO_RO",
+      "name": "로로여객선기초교육/Basic training for ro-ro passenger ships",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 5,
+      "typeName": "Job skill education",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Ro-Ro Passenger Ship",
+        "Ro Ro Passenger Ship"
+      ]
+    },
+    {
+      "id": 80,
+      "code": "LMT",
+      "name": "리더쉽 및 관리기술/Leadership and Managerial skill Training",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 13,
+      "typeName": "Training, Cert for Korean",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Leadership and Managerial Skill"
+      ]
+    },
+    {
+      "id": 79,
+      "code": "LTT",
+      "name": "리더쉽 및 팀워크/Leadership and Teamwork Training (BRM/ERM)",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 13,
+      "typeName": "Training, Cert for Korean",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Leadership and Teamwork",
+        "Bridge Resource Management",
+        "Engine Room Resource Management"
+      ]
+    },
+    {
+      "id": 26,
+      "code": "PSCRB",
+      "name": "상급안전(구명)/Proficiency in Survival Craft & Rescue Boat",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 3,
+      "typeName": "Safety Education",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Proficiency in Survival Craft",
+        "Survival Craft and Rescue Boats",
+        "Survival Craft and Rescue Boat"
+      ]
+    },
+    {
+      "id": 25,
+      "code": "AFF",
+      "name": "상급안전(소화)/Advanced Fire-Fighting Training",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 3,
+      "typeName": "Safety Education",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Advanced Fire Fighting",
+        "Advanced Fire-Fighting"
+      ]
+    },
+    {
+      "id": 27,
+      "code": "MFA",
+      "name": "상급안전(응급)/Medical First Aid Training",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 3,
+      "typeName": "Safety Education",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Medical First Aid"
+      ]
+    },
+    {
+      "id": 33,
+      "code": "SSO_RU",
+      "name": "선박보안교육(상급)/Ship Security Officer (RU)",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 4,
+      "typeName": "Security Education",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 32,
+      "code": "SSO",
+      "name": "선박보안교육(상급)/Ship Security Officer Training",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 4,
+      "typeName": "Security Education",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Ship Security Officer"
+      ]
+    },
+    {
+      "id": 30,
+      "code": "DSD",
+      "name": "선박보안교육(중급)/Designated Security Duty",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 4,
+      "typeName": "Security Education",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Designated Security Duties",
+        "Designated Security Duty"
+      ]
+    },
+    {
+      "id": 31,
+      "code": "DSD_RU",
+      "name": "선박보안교육(중급)/Designated Security Duty (RU)",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 4,
+      "typeName": "Security Education",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 22,
+      "code": "SCK",
+      "name": "선박조리사교육/Ship's Cook",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 2,
+      "typeName": "COC of seafarer's country",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Ships Cook",
+        "Cook Training"
+      ]
+    },
+    {
+      "id": 88,
+      "code": "SHS",
+      "name": "선박조종시뮬레이션/Ship Handling Simulation",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 13,
+      "typeName": "Training, Cert for Korean",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Ship Handling Simulation",
+        "Ship Handling Simulator"
+      ]
+    },
+    {
+      "id": 10,
+      "code": "SID",
+      "name": "선원등록증/SID",
+      "nameKorea": "",
+      "category": "PERSONAL",
+      "expiration": "DateLimit",
+      "typeId": 1,
+      "typeName": "Personal Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "SEAFARER'S IDENTITY DOCUMENT",
+        "SEAFARERS IDENTITY DOCUMENT",
+        "S.I.D"
+      ]
+    },
+    {
+      "id": 7,
+      "code": "SB_BHS",
+      "name": "선원수첩/Seaman Book (BHS)",
+      "nameKorea": "",
+      "category": "PERSONAL",
+      "expiration": "DateLimit",
+      "typeId": 1,
+      "typeName": "Personal Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "SEAMAN BOOK (BHS)",
+        "BAHAMAS SEAMAN BOOK",
+        "COMMONWEALTH OF THE BAHAMAS SEAMAN'S BOOK",
+        "BAHAMAS DISCHARGE BOOK",
+        "Seafarer's Identification and Record Book"
+      ]
+    },
+    {
+      "id": 8,
+      "code": "SB_CN",
+      "name": "선원수첩/Seaman Book (CN)",
+      "nameKorea": "",
+      "category": "PERSONAL",
+      "expiration": "DateLimit",
+      "typeId": 1,
+      "typeName": "Personal Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "SEAMAN BOOK (CN)",
+        "CHINESE SEAMAN BOOK",
+        "CHINA SEAMAN'S BOOK",
+        "PEOPLE'S REPUBLIC OF CHINA SEAFARER'S PASSPORT",
+        "DEPARTMENT OF MARINE ADMINISTRATION",
+        "Seafarer's Identification and Record Book",
+        "Seaman's Certificate"
+      ]
+    },
+    {
+      "id": 5,
+      "code": "SB_ID",
+      "name": "선원수첩/Seaman Book (ID)",
+      "nameKorea": "",
+      "category": "PERSONAL",
+      "expiration": "DateLimit",
+      "typeId": 1,
+      "typeName": "Personal Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "SEAMAN BOOK (ID)",
+        "INDONESIAN SEAMAN BOOK",
+        "BUKU PELAUT",
+        "REPUBLIK INDONESIA BUKU PELAUT",
+        "INDONESIA CDC",
+        "DEPARTMENT OF MARINE ADMINISTRATION",
+        "Seafarer's Identification and Record Book"
+      ]
+    },
+    {
+      "id": 2,
+      "code": "SB_KR",
+      "name": "선원수첩/Seaman Book (KR)",
+      "nameKorea": "",
+      "category": "PERSONAL",
+      "expiration": "None",
+      "typeId": 1,
+      "typeName": "Personal Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        }
+      ],
+      "keyword": [
+        "REPUBLIC OF KOREA SEAMAN'S BOOK",
+        "REPUBLIC OF KOREA SEAFARER'S BOOK",
+        "ROK SEAMAN BOOK",
+        "KOREA SEAMAN BOOK",
+        "DEPARTMENT OF MARINE ADMINISTRATION",
+        "Seafarer's Identification and Record Book",
+        "Seaman's Book",
+        "Seafarer's Book"
+      ]
+    },
+    {
+      "id": 4,
+      "code": "SB_MM",
+      "name": "선원수첩/Seaman Book (MM)",
+      "nameKorea": "",
+      "category": "PERSONAL",
+      "expiration": "DateLimit",
+      "typeId": 1,
+      "typeName": "Personal Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "SEAMAN BOOK (MM)",
+        "MYANMAR SEAMAN BOOK",
+        "REPUBLIC OF THE UNION OF MYANMAR SEAMAN'S BOOK",
+        "DEPARTMENT OF MARINE ADMINISTRATION",
+        "Seafarer Book",
+        "Seafarer's Identification and Record Book",
+        "Continuous Discharge Certificate",
+        "CDC"
+      ]
+    },
+    {
+      "id": 3,
+      "code": "SB_PH",
+      "name": "선원수첩/Seaman Book (PH)",
+      "nameKorea": "",
+      "category": "PERSONAL",
+      "expiration": "DateLimit",
+      "typeId": 1,
+      "typeName": "Personal Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "SEAMAN BOOK (PH)",
+        "PHILIPPINE SEAMAN BOOK",
+        "PHILIPPINES SEAMAN'S BOOK",
+        "DEPARTMENT OF MARINE ADMINISTRATION",
+        "Seafarer's Identification and Record Book",
+        "Seafarer's Record Book",
+        "SIRB"
+      ]
+    },
+    {
+      "id": 51,
+      "code": "SB_PN",
+      "name": "선원수첩/Seaman Book (PN)",
+      "nameKorea": "",
+      "category": "PERSONAL",
+      "expiration": "DateLimit",
+      "typeId": 7,
+      "typeName": "Panama Flag",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "SEAMAN BOOK (PN)",
+        "PANAMA SEAMAN BOOK",
+        "REPUBLIC OF PANAMA SEAMAN'S BOOK",
+        "REPÚBLICA DE PANAMÁ LIBRETA DE MARINERO",
+        "PN SB",
+        "PANAMA CDC",
+        "Seafarer's Identification and Record Book",
+        "Libreta de Marino"
+      ]
+    },
+    {
+      "id": 6,
+      "code": "SB_RU",
+      "name": "선원수첩/Seaman Book (RU)",
+      "nameKorea": "",
+      "category": "PERSONAL",
+      "expiration": "DateLimit",
+      "typeId": 1,
+      "typeName": "Personal Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "SEAMAN BOOK (RU)",
+        "RUSSIAN SEAMAN BOOK",
+        "RUSSIAN FEDERATION SEAMAN'S BOOK",
+        "Seafarer's Identification and Record Book",
+        "Seafarer's Identity Document"
+      ]
+    },
+    {
+      "id": 16,
+      "code": "PJE",
+      "name": "승선전 교육 이수증/Pre-Joining Education",
+      "nameKorea": null,
+      "category": "PERSONAL",
+      "expiration": "None",
+      "typeId": 1,
+      "typeName": "Personal Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 13,
+      "code": "DAA",
+      "name": "신체검사(마약알콜)/Drugs and Alcohol Test",
+      "nameKorea": "",
+      "category": "PERSONAL",
+      "expiration": "DateLimit",
+      "typeId": 1,
+      "typeName": "Personal Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "ALCOHOL AND DRUG SCREENING",
+        "DRUG & ALCOHOL TEST CERTIFICATE",
+        "D&A TEST",
+        "Drug and Alcohol Test",
+        "Drugs and Alcohol",
+        "Drug and Alcohol"
+      ]
+    },
+    {
+      "id": 14,
+      "code": "BCC",
+      "name": "신체검사(케미컬)/Blood Test For Chemical Contamination",
+      "nameKorea": "",
+      "category": "PERSONAL",
+      "expiration": "DateLimit",
+      "typeId": 1,
+      "typeName": "Personal Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "CHEMICAL CONTAMINATION BLOOD TEST",
+        "BLOOD CHEMICAL ANALYSIS",
+        "CHEMICAL EXPOSURE BLOOD TEST",
+        "Blood Test",
+        "Chemical Contamination"
+      ]
+    },
+    {
+      "id": 12,
+      "code": "MEDICAL",
+      "name": "신체검사(특수)/Medical",
+      "nameKorea": null,
+      "category": "PERSONAL",
+      "expiration": "DateLimit",
+      "typeId": 1,
+      "typeName": "Personal Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Certificate of Medical Fitness",
+        "Medical Fitness Certificate",
+        "Medical Fitness",
+        "Medical Examination"
+      ]
+    },
+    {
+      "id": 87,
+      "code": "SOE",
+      "name": "안전관리자교육/Safety Officer Education",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 13,
+      "typeName": "Training, Cert for Korean",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": []
+    },
+    {
+      "id": 40,
+      "code": "BPST",
+      "name": "여객선기초교육/Passenger ship basic training",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 5,
+      "typeName": "Job skill education",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Passenger Ship Crowd Management",
+        "Crowd Management",
+        "Passenger Ship Familiarization"
+      ]
+    },
+    {
+      "id": 41,
+      "code": "APST",
+      "name": "여객선상급교육/Passenger ship advanced retraining",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 5,
+      "typeName": "Job skill education",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Crisis Management and Human Behaviour",
+        "Passenger Safety, Cargo Safety and Hull Integrity"
+      ]
+    },
+    {
+      "id": 1,
+      "code": "PP",
+      "name": "여권/Passport",
+      "nameKorea": "",
+      "category": "PERSONAL",
+      "expiration": "DateLimit",
+      "typeId": 1,
+      "typeName": "Personal Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "PP",
+        "PASSPORT"
+      ]
+    },
+    {
+      "id": 17,
+      "code": "ID_CARD_KR",
+      "name": "외국인 등록증/Alien Registration Card (KR)",
+      "nameKorea": "",
+      "category": "PERSONAL",
+      "expiration": "DateLimit",
+      "typeId": 1,
+      "typeName": "Personal Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "ARC",
+        "REPUBLIC OF KOREA ALIEN REGISTRATION CARD",
+        "ALIEN REGISTRATION CARD",
+        "외국인등록증"
+      ]
+    },
+    {
+      "id": 21,
+      "code": "ABE_II_5",
+      "name": "유능부원/Able Seafarer (ABE II/5, III/5)",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 2,
+      "typeName": "COC of seafarer's country",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Able Seafarer Deck",
+        "Able Seafarer Engine",
+        "Able Seaman"
+      ]
+    },
+    {
+      "id": 28,
+      "code": "MC",
+      "name": "의료관리자/Medical Care Training",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 3,
+      "typeName": "Safety Education",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Medical Care",
+        "Medical Care on Board Ship"
+      ]
+    },
+    {
+      "id": 23,
+      "code": "III_7",
+      "name": "전자기관부원/Electrical rating III/7",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 2,
+      "typeName": "COC of seafarer's country",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Electro-Technical Rating",
+        "Electro Technical Rating"
+      ]
+    },
+    {
+      "id": 86,
+      "code": "ECDIS_MAKER",
+      "name": "전자해도(메이커교육)/ECDIS MAKER",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 13,
+      "typeName": "Training, Cert for Korean",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "ECDIS Maker",
+        "Type Specific ECDIS"
+      ]
+    },
+    {
+      "id": 36,
+      "code": "ECDIS",
+      "name": "전자해도/ECDIS",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 5,
+      "typeName": "Job skill education",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Electronic Chart Display and Information System"
+      ]
+    },
+    {
+      "id": 37,
+      "code": "BOCT",
+      "name": "탱커기초/Basic Training for Oil and Chemical Tanker",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 5,
+      "typeName": "Job skill education",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Basic Training for Oil and Chemical Tanker Cargo Operations",
+        "Basic Training for Oil and Chemical Tanker"
+      ]
+    },
+    {
+      "id": 39,
+      "code": "AOT",
+      "name": "탱커직무교육(오일)/Advanced Training for Oil Tanker",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 5,
+      "typeName": "Job skill education",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Advanced Training for Oil Tanker Cargo Operations"
+      ]
+    },
+    {
+      "id": 38,
+      "code": "ACT",
+      "name": "탱커직무교육(케미컬)/Advanced Training for Chemical Tanker",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": null,
+      "typeId": 5,
+      "typeName": "Job skill education",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Advanced Training for Chemical Tanker Cargo Operations"
+      ]
+    },
+    {
+      "id": 19,
+      "code": "GOC",
+      "name": "통신면허(선원국)/GMDSS,Radio Certificate(seafarer's country)",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 2,
+      "typeName": "COC of seafarer's country",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "General Operator's Certificate",
+        "GMDSS Radio Operator",
+        "Radio Operator's Certificate"
+      ]
+    },
+    {
+      "id": 18,
+      "code": "COC",
+      "name": "해기면허(선원국)/Certificate of Competency(seafarer's country)",
+      "nameKorea": null,
+      "category": "CERTIFICATE",
+      "expiration": "DateLimit",
+      "typeId": 2,
+      "typeName": "COC of seafarer's country",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "Certificate of Competence"
+      ]
+    },
+    {
+      "id": 15,
+      "code": "YF",
+      "name": "황열/Yellow Fever",
+      "nameKorea": "",
+      "category": "PERSONAL",
+      "expiration": "DateLimit",
+      "typeId": 1,
+      "typeName": "Personal Certificate",
+      "certificateAttachField": [
+        {
+          "id": null,
+          "fieldName": "License Number",
+          "field": "NUMBER"
+        },
+        {
+          "id": null,
+          "fieldName": "Start Date",
+          "field": "START"
+        },
+        {
+          "id": null,
+          "fieldName": "End Date",
+          "field": "END"
+        }
+      ],
+      "keyword": [
+        "INTERNATIONAL CERTIFICATE OF VACCINATION AGAINST YELLOW FEVER",
+        "YELLOW FEVER VACCINATION CERTIFICATE",
+        "International Certificate of Vaccination",
+        "Vaccination or Prophylaxis"
+      ]
+    }
+  ],
+  "issueAt": "2026-12-10 04:24:40"
+}
